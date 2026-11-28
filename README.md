@@ -1,5 +1,7 @@
 # Determinantal complexity of the five-by-five permanent
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#permanent-and-hessian-results).
+
 How small can an affine-linear determinantal representation of the generic five-by-five permanent be?
 
 ## Partial result
