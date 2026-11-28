@@ -1,0 +1,16 @@
+import PermanentFiveStatement
+import PermanentEndpointInterval
+import PermanentFullLine
+import PermanentTenKernel
+import PermanentFifteenExclusion
+import PermanentShapeClassification
+import PermanentTransferFaithful
+import PencilFourPrime
+import PermanentIntervalStatement
+import PermanentLineStatement
+import PermanentEndpointStatement
+import PermanentStripStatement
+
+/-! Named results for the question documented in README.md. -/
+
+#print axioms complex_five_by_five_permanent_twenty_one
